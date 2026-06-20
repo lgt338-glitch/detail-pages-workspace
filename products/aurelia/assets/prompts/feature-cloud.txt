@@ -1,0 +1,3 @@
+#claude
+@1200x800
+Flat vector UI illustration of "Cloud Sync". Three device silhouettes (MacBook, iPhone, iPad) arranged in a soft triangle, each showing a small thumbnail of the same edited photo. Between them: thin magenta arcs with tiny upload/download arrows indicating real-time sync. A small cloud icon floats above the center with a soft magenta glow. Pastel background, clean and friendly, lots of whitespace.

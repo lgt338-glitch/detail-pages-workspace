@@ -1,0 +1,3 @@
+#claude
+@1200x800
+Modern flat vector UI illustration of a photo editing app screen showing "One-click AI Enhance". Center: a single large photo card split diagonally — left half dull/flat, right half vibrant and color-graded. Above the photo: a glowing magenta button labeled with a sparkle icon. To the right: three thin slider bars (exposure, color, clarity) auto-animating to optimal values. Background: clean white with a soft magenta blob blur in the top-right corner.

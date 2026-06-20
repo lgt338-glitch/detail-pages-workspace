@@ -1,0 +1,3 @@
+#claude
+@1200x800
+Flat vector UI illustration of "Batch Processing". A vertical stack of 8 photo thumbnails sliding through a stylized translucent magenta arch labeled with a small lightning icon, emerging on the right side as polished, color-graded versions. Below the arch: a thin progress bar at about 70% filled with a magenta gradient and the count "734 / 1,000". Clean, minimal, conveyor-belt feeling. Lots of whitespace.

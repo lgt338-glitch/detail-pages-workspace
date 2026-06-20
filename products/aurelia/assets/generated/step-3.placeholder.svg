@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 900" width="900" height="900" role="img" aria-label="step-3 placeholder">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#fdf2f8"/>
+      <stop offset="100%" stop-color="#ffffff"/>
+    </linearGradient>
+    <pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.2" fill="#ec4899" opacity="0.18"/>
+    </pattern>
+  </defs>
+  <rect width="100%" height="100%" fill="url(#g)"/>
+  <rect width="100%" height="100%" fill="url(#dots)"/>
+  <g transform="translate(450, 450)" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Apple SD Gothic Neo', 'Pretendard', sans-serif">
+    <circle r="64" fill="white" stroke="#ec4899" stroke-width="2"/>
+    <text y="8" font-size="28" font-weight="700" fill="#ec4899">step-3</text>
+    <text y="80" font-size="16" fill="#64748b">900 × 900 · #gemini placeholder</text>
+    <text y="110" font-size="13" fill="#94a3b8">run: node scripts/gen-images.mjs --product &lt;slug&gt;</text>
+  </g>
+</svg>

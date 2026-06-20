@@ -1,0 +1,3 @@
+#claude
+@1400x120
+A single horizontal strip containing six fictional media outlet wordmarks in grayscale, evenly spaced. Wordmarks should look like editorial logos (e.g. THE VERGE-style, WIRED-style, FAST COMPANY-style, PRODUCT HUNT-style, BLOOMBERG-style, TECHCRUNCH-style) but with different invented names. All on a transparent background, dark gray #94a3b8. Each wordmark in its own distinct sans-serif typographic treatment.

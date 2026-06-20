@@ -1,0 +1,3 @@
+#claude
+@1200x800
+Flat vector UI illustration of "Style Presets" — a 3x3 grid of square photo thumbnails, each showing the same portrait photo in a different color treatment: cinematic teal-orange, warm vintage, cool moody blue, sun-faded film, B&W high contrast, soft pastel, golden hour, neon night, muted earthy. The center tile is highlighted with a thick magenta border and a small magenta checkmark in the corner. Whitespace background, rounded thumbnails with subtle shadows.

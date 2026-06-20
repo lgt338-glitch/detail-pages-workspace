@@ -1,0 +1,3 @@
+#claude
+@1200x800
+Modern flat vector UI illustration of "Smart Object Remove" in a photo editor. A landscape photo of a beach with a single tourist figure highlighted by a dashed magenta selection lasso. Floating tooltip pointing at the figure with a small sparkle icon. Right side: same photo, the figure cleanly removed, only sand and waves remain. Subtle "Before / After" labels in a sans-serif. Soft pastel beach colors, generous whitespace, flat 2-color vector style with magenta accents.

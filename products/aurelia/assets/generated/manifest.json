@@ -1,0 +1,130 @@
+{
+  "after": {
+    "hash": "01f54303cade0ae7ae518cb7d93bab53d6fd8bc7",
+    "model": "#gemini",
+    "width": 1200,
+    "height": 800,
+    "kind": "placeholder",
+    "at": "2026-06-20T06:33:08.913Z"
+  },
+  "before": {
+    "hash": "9694394a46909f5e23b4b0979e28f7d8c3b9a597",
+    "model": "#gemini",
+    "width": 1200,
+    "height": 800,
+    "kind": "placeholder",
+    "at": "2026-06-20T06:33:08.917Z"
+  },
+  "feature-batch": {
+    "hash": "60a9c064ffa20ebafff8a069cb45b1b882ab0185",
+    "model": "#claude",
+    "width": 1200,
+    "height": 800,
+    "kind": "placeholder",
+    "at": "2026-06-20T06:33:08.919Z"
+  },
+  "feature-cloud": {
+    "hash": "c2037b27ae6cb3bde86747645c4dd4b30c29b7a5",
+    "model": "#claude",
+    "width": 1200,
+    "height": 800,
+    "kind": "placeholder",
+    "at": "2026-06-20T06:33:08.920Z"
+  },
+  "feature-enhance": {
+    "hash": "4fa48f7b671563b1d998baa0c149bcd590fc94f6",
+    "model": "#claude",
+    "width": 1200,
+    "height": 800,
+    "kind": "placeholder",
+    "at": "2026-06-20T06:33:08.921Z"
+  },
+  "feature-preset": {
+    "hash": "cb32faffc0567942f6cc2f93371e130d510855a7",
+    "model": "#claude",
+    "width": 1200,
+    "height": 800,
+    "kind": "placeholder",
+    "at": "2026-06-20T06:33:08.923Z"
+  },
+  "feature-raw": {
+    "hash": "8bed694a1fd24847a0940d08a99369d623850e8e",
+    "model": "#claude",
+    "width": 1200,
+    "height": 800,
+    "kind": "placeholder",
+    "at": "2026-06-20T06:33:08.924Z"
+  },
+  "feature-remove": {
+    "hash": "80e020e5a78da2b00facc404e43f50ecb6060c63",
+    "model": "#claude",
+    "width": 1200,
+    "height": 800,
+    "kind": "placeholder",
+    "at": "2026-06-20T06:33:08.925Z"
+  },
+  "final-cta": {
+    "hash": "56e53b5bf7e4af5b9a996f5a3a4144227b571f28",
+    "model": "#gemini",
+    "width": 1920,
+    "height": 800,
+    "kind": "placeholder",
+    "at": "2026-06-20T06:33:08.926Z"
+  },
+  "hero": {
+    "hash": "12f94cbf44b4bc7b0f0c3aeb7235fd97fd7f7746",
+    "model": "#gemini",
+    "width": 1920,
+    "height": 1200,
+    "kind": "placeholder",
+    "at": "2026-06-20T06:33:08.927Z"
+  },
+  "noise": {
+    "hash": "21db6280cd9ff9f839711edfe1552abedab3d727",
+    "model": "#claude",
+    "width": 320,
+    "height": 320,
+    "kind": "placeholder",
+    "at": "2026-06-20T06:33:08.928Z"
+  },
+  "step-1": {
+    "hash": "a7fea363c887a6ad20c805ba24a9bb9387082533",
+    "model": "#gemini",
+    "width": 900,
+    "height": 900,
+    "kind": "placeholder",
+    "at": "2026-06-20T06:33:08.928Z"
+  },
+  "step-2": {
+    "hash": "3d65b178b95739ec09e8c39c00242958defa992d",
+    "model": "#gemini",
+    "width": 900,
+    "height": 900,
+    "kind": "placeholder",
+    "at": "2026-06-20T06:33:08.929Z"
+  },
+  "step-3": {
+    "hash": "cb81c1d2f7d9351396437af160770b3f42f9a55a",
+    "model": "#gemini",
+    "width": 900,
+    "height": 900,
+    "kind": "placeholder",
+    "at": "2026-06-20T06:33:08.931Z"
+  },
+  "step-4": {
+    "hash": "14e05d47f41c10e5ce32fecc95e8f2cec0a6a781",
+    "model": "#gemini",
+    "width": 900,
+    "height": 900,
+    "kind": "placeholder",
+    "at": "2026-06-20T06:33:08.932Z"
+  },
+  "trust-logos": {
+    "hash": "241e4d533986902df85d16280a26dd526fcb5a90",
+    "model": "#claude",
+    "width": 1400,
+    "height": 120,
+    "kind": "placeholder",
+    "at": "2026-06-20T06:33:08.933Z"
+  }
+}

@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Detail Pages Workspace</title>
+<style>
+  :root { --brand: #007aff; --ink: #1d1d1f; --ink-soft: #515154; --line: #ececec; }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo",
+                 "Pretendard", "Segoe UI", "Noto Sans KR", sans-serif;
+    color: var(--ink); background: #fff;
+    min-height: 100vh; display: grid; place-items: center;
+    padding: 48px 24px; line-height: 1.6;
+  }
+  main { max-width: 720px; width: 100%; }
+  h1 { font-size: 48px; font-weight: 800; letter-spacing: -1px; }
+  p.lead { font-size: 18px; color: var(--ink-soft); margin: 16px 0 40px; }
+  ul.products { list-style: none; display: grid; gap: 12px; }
+  ul.products a {
+    display: flex; align-items: center; justify-content: space-between;
+    padding: 20px 24px; border: 1px solid var(--line); border-radius: 16px;
+    color: var(--ink); text-decoration: none;
+    transition: transform .15s ease, box-shadow .15s ease, border-color .15s;
+  }
+  ul.products a:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 12px 32px rgba(0,0,0,0.06);
+    border-color: var(--brand);
+  }
+  ul.products strong { font-size: 18px; font-weight: 700; }
+  ul.products small { color: var(--ink-soft); font-size: 13px; }
+  .arrow { color: var(--brand); font-weight: 700; font-size: 20px; }
+  .api {
+    margin-top: 56px; padding: 24px; background: #fafafa;
+    border-radius: 16px; font-size: 14px; color: var(--ink-soft);
+  }
+  .api h2 { color: var(--ink); font-size: 15px; margin-bottom: 12px; }
+  .api code {
+    background: #fff; padding: 2px 8px; border-radius: 6px;
+    font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+    color: var(--ink); font-size: 13px;
+  }
+  .api li { margin: 6px 0; list-style: none; }
+</style>
+</head>
+<body>
+<main>
+  <h1>Detail Pages</h1>
+  <p class="lead">
+    제품 상세페이지 모음. Cloudflare Pages 에 자동배포되고, iOS 펌웨어는
+    Apple CDN 에서 사용자 PC 가 직접 다운로드합니다 — 우리 인프라는 비용 0 에 가깝게.
+  </p>
+
+  <ul class="products">
+    <li>
+      <a href="/aurelia/">
+        <span><strong>Aurelia</strong><br><small>첫 번째 상세페이지</small></span>
+        <span class="arrow">→</span>
+      </a>
+    </li>
+  </ul>
+
+  <div class="api">
+    <h2>API 엔드포인트</h2>
+    <ul>
+      <li><code>GET /firmware/{identifier}</code> — Apple 서명된 IPSW 직링크 목록</li>
+      <li><code>POST /license/verify</code> — 라이선스 키 검증 (KV 바인딩 후 동작)</li>
+      <li><code>GET /health</code> — 헬스 체크</li>
+    </ul>
+  </div>
+</main>
+</body>
+</html>

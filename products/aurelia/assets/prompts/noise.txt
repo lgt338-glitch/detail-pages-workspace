@@ -1,0 +1,3 @@
+#claude
+@320x320
+A subtle film grain noise pattern as an SVG: many tiny semi-transparent dots randomly distributed across the canvas, very low opacity. Pure black on transparent background. Tileable. No text.
